@@ -1,5 +1,5 @@
 // Keeps only the app's screens on the phone. Guest and money data are never cached.
-const CACHE = 'mroyal-v2';
+const CACHE = 'mroyal-v3';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()

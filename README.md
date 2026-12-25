@@ -23,5 +23,9 @@ Paste the data link and your own access key. Both stay on that phone only.
 | `apps-script/DataApi.gs` | Data link and access checks |
 | `apps-script/Profit.gs` | Profit calculation, for when the new sheets are live |
 
-Staff can record power cuts and maintenance problems from the app. Those records are saved in a private
-Google Sheet that the data link creates. Everything else is for viewing only in this version.
+Staff can record power cuts, maintenance problems and one daily report for each hotel day: rooms sold and their
+prices, bar, kitchen, money collected and expenses. The manager or front desk sends the report, and only the CEO can
+approve it. After that, only the CEO can change it. A changed line is marked Void, never deleted.
+
+Those records are saved in a private Google Sheet that the data link creates. Bookings and balances are for viewing
+only in this version.
